@@ -23,7 +23,7 @@
   "451364731997": {
     "live": true,
     "recording": true,
-    "start_ts": 1796803062,
+    "start_ts": 1796807861,
     "name": "蛋总的小摊",
     "checked_at": 1796809688
   },
@@ -77,9 +77,9 @@
     "checked_at": 1796809688
   },
   "961019695933": {
-    "live": true,
-    "recording": true,
-    "start_ts": 1796809656,
+    "live": false,
+    "recording": false,
+    "start_ts": null,
     "name": "麻花在泰国",
     "checked_at": 1796809688
   }
