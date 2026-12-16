@@ -51,6 +51,30 @@
  ],
  "assets": [
   {
+   "id": 892179943,
+   "n": "audio_73803132293_20261216_225148.log",
+   "z": 197,
+   "u": "https://github.com/willisfeng/douyin/releases/download/rec-49824539850/audio_73803132293_20261216_225148.log",
+   "c": "2026-12-16T19:53:28Z",
+   "ty": "t",
+   "ri": null,
+   "an": "oth",
+   "st": null,
+   "et": null
+  },
+  {
+   "id": 892179895,
+   "n": "ffmpeg_73803132293_20261216_225148.log",
+   "z": 197,
+   "u": "https://github.com/willisfeng/douyin/releases/download/rec-49824539850/ffmpeg_73803132293_20261216_225148.log",
+   "c": "2026-12-16T19:53:27Z",
+   "ty": "t",
+   "ri": null,
+   "an": "oth",
+   "st": null,
+   "et": null
+  },
+  {
    "id": 890937204,
    "n": "audio_451364731997_20261216_190751.log",
    "z": 2913,
